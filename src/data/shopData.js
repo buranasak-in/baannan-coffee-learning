@@ -17,7 +17,7 @@ export const SHOP_INFO = {
   hours: "08:00 – 17:00 น.",
   closedDay: "หยุดทุกวันพุธ",
   specialNotice: "เปิดพิเศษเฉพาะวันพุธที่จัดโปรฯ ครบรอบ 6 เดือน",
-  promoTitle: "โปรฯ ครบรอบ 6 เดือน: ซื้อ 1 แถม 1",
+  promoTitle: "ซื้อ 1 แถม 1 เฉพาะเครื่องดื่มเย็น 50 แก้วแรก",
   promoNote: "เงื่อนไขเมนูที่ร่วมรายการรอประกาศเร็ว ๆ นี้",
   lineId: "@baannan",
   lineUrl: "https://line.me/R/ti/p/@baannan",
