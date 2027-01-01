@@ -42,7 +42,7 @@ export default function Footer() {
                 className="w-full inline-flex items-center justify-center gap-2 bg-[#6B4226] hover:bg-[#56341E] text-[#FAF7F2] font-medium py-3.5 px-5 rounded-xl transition-colors"
               >
                 <MapPin className="w-5 h-5" />
-                <span>เปิดแผนที่ Google Maps (พิกัดชั่วคราว)</span>
+                <span>เปิดแผนที่ Google Maps</span>
               </a>
             </div>
           </div>
