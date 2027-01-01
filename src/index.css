@@ -1,1 +1,81 @@
 @import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: "Prompt", sans-serif;
+    background-color: #faf7f2;
+    color: #3c2a21;
+  }
+
+  .font-serif-display {
+    font-family: "Playfair Display", "Prompt", serif;
+  }
+}
+
+/* แอนิเมชันน้องแมวเดินจากซ้ายไปขวาแบบไม่กระตุก */
+@keyframes cat-walk {
+  0% {
+    transform: translateX(-120%);
+  }
+  100% {
+    transform: translateX(100vw);
+  }
+}
+
+.animate-cat-walk {
+  animation: cat-walk 14s linear infinite;
+}
+
+/* กรณีผู้ใช้ตั้งค่าลดการเคลื่อนไหวในมือถือ */
+@media (prefers-reduced-motion: reduce) {
+  .animate-cat-walk {
+    animation: none;
+    transform: translateX(16px);
+  }
+}
+
+/* เด้งขึ้นมาตอนเข้าหน้าเว็บ */
+@keyframes cat-pop-enter {
+  0% {
+    opacity: 0;
+    transform: translateY(28px) scale(0.75);
+  }
+  60% {
+    opacity: 1;
+    transform: translateY(-7px) scale(1.06);
+  }
+  80% {
+    transform: translateY(2px) scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-cat-pop {
+  animation: cat-pop-enter 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* น้องแมวเดินจากซ้ายไปขวาแบบไม่กระตุก */
+@keyframes cat-walk {
+  0% {
+    transform: translateX(-120%);
+  }
+  100% {
+    transform: translateX(100vw);
+  }
+}
+
+.animate-cat-walk {
+  animation: cat-walk 14s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-cat-pop,
+  .animate-cat-walk {
+    animation: none;
+    transform: none;
+    opacity: 1;
+  }
+}
