@@ -1,3 +1,14 @@
+import ameImg from "../assets/ame.jpg";
+import latteImg from "../assets/latte.jpg";
+import capImg from "../assets/cap.jpg";
+import matchaImg from "../assets/matcha.jpg";
+import chocoFrappeImg from "../assets/chocho-milk.jpg";
+import iceCoffeeImg from "../assets/ice-coffee.jpg";
+import latteArtImg from "../assets/latte.jpg";
+import hotCoffeeImg from "../assets/coffee.jpg";
+import coffeeShopImg from "../assets/coffee-shop.jpg";
+import bekeryImg from "../assets/bekery-1.jpg";
+
 export const SHOP_INFO = {
   name: "บ้านแนนคอฟฟี่",
   tagline: "กาแฟแก้วโปรด ใกล้บ้านคุณ",
@@ -25,8 +36,7 @@ export const MENU_ITEMS = [
     icedPrice: 50,
     frappePrice: null,
     isBestSeller: true,
-    image:
-      "https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=600&q=80",
+    image: ameImg,
   },
   {
     id: 2,
@@ -36,8 +46,7 @@ export const MENU_ITEMS = [
     icedPrice: 55,
     frappePrice: null,
     isBestSeller: true,
-    image:
-      "https://images.unsplash.com/photo-1534778101976-62847782c213?auto=format&fit=crop&w=600&q=80",
+    image: latteImg,
   },
   {
     id: 3,
@@ -47,7 +56,7 @@ export const MENU_ITEMS = [
     icedPrice: 55,
     frappePrice: null,
     isBestSeller: false,
-    image: null, // ยังไม่มีรูป -> ใช้ Placeholder สวย ๆ แทน
+    image: capImg,
   },
   {
     id: 4,
@@ -57,7 +66,7 @@ export const MENU_ITEMS = [
     icedPrice: 55,
     frappePrice: null,
     isBestSeller: true,
-    image: null,
+    image: matchaImg,
   },
   {
     id: 5,
@@ -67,7 +76,7 @@ export const MENU_ITEMS = [
     icedPrice: null,
     frappePrice: 60,
     isBestSeller: false,
-    image: null,
+    image: chocoFrappeImg,
   },
 ];
 
@@ -76,31 +85,26 @@ export const HERO_GALLERY = [
   {
     id: 1,
     label: "อเมริกาโน่เย็น",
-    image:
-      "https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=600&q=80",
+    image: iceCoffeeImg,
   },
   {
     id: 2,
-    label: "ลาเต้อาร์ต",
-    image:
-      "https://images.unsplash.com/photo-1534778101976-62847782c213?auto=format&fit=crop&w=600&q=80",
+    label: "ลาเต้ร้อน",
+    image: latteArtImg,
   },
   {
     id: 3,
-    label: "กาแฟร้อน",
-    image:
-      "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80",
+    label: "กาแฟดำร้อน",
+    image: hotCoffeeImg,
   },
   {
     id: 4,
-    label: "มุมกาแฟสบาย ๆ",
-    image:
-      "https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=600&q=80",
+    label: "มุมนั่งจิบกาแฟสบาย ๆ",
+    image: coffeeShopImg,
   },
   {
     id: 5,
-    label: "เมนูแนะนำ",
-    image:
-      "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=600&q=80",
+    label: "เบเกอรี่แนะนำ",
+    image: bekeryImg,
   },
 ];
