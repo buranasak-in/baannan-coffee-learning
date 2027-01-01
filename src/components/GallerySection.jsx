@@ -25,9 +25,6 @@ export default function GallerySection() {
               บรรยากาศร้านและแก้วโปรด
             </h2>
           </div>
-          <span className="text-xs text-[#7A6557] bg-[#FAF7F2] border border-[#E2D5C3] px-3 py-1 rounded-full">
-            เดโม (รอเปลี่ยนรูปร้านจริง)
-          </span>
         </div>
 
         <div className="relative rounded-3xl overflow-hidden bg-[#E5D9C8] aspect-4/3 m:aspect-video shadow-sm">
